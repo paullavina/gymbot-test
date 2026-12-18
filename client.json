@@ -1,0 +1,11 @@
+---
+layout: null
+---
+{% assign owner = site.github.owner_name | downcase -%}
+{% assign repo = site.github.repository_name -%}
+{
+  "client_id": "https://{{ owner }}.github.io/{{ repo }}/client.json",
+  "client_name": "Gymbot",
+  "token_endpoint_auth_method": "none",
+  "redirect_uris": ["https://{{ owner }}.github.io/{{ repo }}/"]
+}
